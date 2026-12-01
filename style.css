@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Michroma&display=swap');
+
+body {
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   width: 100%;
+   height: 100dvh;
+   margin: 0;
+   transition: background-color 0.5s ease, color 0.5s ease;
+   font-family: "Michroma", sans-serif;
+   font-weight: 400;
+   font-style: normal;
+}
+
+#clock {
+   font-size: 12vmax;
+   color: black;
+}
+
+/* Matin (6h - 12h) */
+.morning { color: #FFB347;  /* Couleur orange pour le matin */
+   background-color: #FFFACD;  /* Couleur jaune clair pour le matin */
+   
+}
+
+/* Après-midi (12h - 18h) */
+.afternoon { color: #87CEEB;  /* Couleur bleu clair pour l'après-midi */
+   background-color: #ADD8E6;  /* Couleur bleu clair pour l'après-midi */
+   
+}
+
+/* Soir (18h - 21h) */
+.evening { color: #FF4500;  /* Couleur rouge/orange pour le soir */
+   background-color: #FFD700;  /* Couleur dorée pour le soir */
+   
+}
+
+/* Nuit (21h - 6h) */
+.night { color: #191970;  /* Couleur bleu foncé pour la nuit */
+   background-color: #000080;  /* Couleur bleu marine pour la nuit */
+   
+}
